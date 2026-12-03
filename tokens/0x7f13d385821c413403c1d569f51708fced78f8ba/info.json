@@ -1,0 +1,15 @@
+{
+  "name": "Testnet aUSD",
+  "description": "Testnet aUSD on Hoodi, used for protocol integration testing.",
+  "tags": [
+    "token",
+    "testnet"
+  ],
+  "links": [
+    {
+      "type": "explorer",
+      "name": "Blockscout",
+      "url": "https://eth-hoodi.blockscout.com/address/0x7f13d385821c413403c1d569f51708fced78f8ba"
+    }
+  ]
+}

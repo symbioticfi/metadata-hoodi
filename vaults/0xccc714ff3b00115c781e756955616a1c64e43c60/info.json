@@ -1,0 +1,15 @@
+{
+  "name": "Testnet mF-ONE Vault ccc7",
+  "description": "Test vault on Hoodi using Testnet mF-ONE (mF-ONE) as collateral.",
+  "tags": [
+    "vault",
+    "testnet"
+  ],
+  "links": [
+    {
+      "type": "explorer",
+      "name": "Blockscout",
+      "url": "https://eth-hoodi.blockscout.com/address/0xccc714ff3b00115c781e756955616a1c64e43c60"
+    }
+  ]
+}

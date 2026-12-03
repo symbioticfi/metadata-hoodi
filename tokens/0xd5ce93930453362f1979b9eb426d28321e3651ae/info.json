@@ -1,0 +1,16 @@
+{
+  "name": "Testnet USDC Vault",
+  "description": "ERC-20 shares of Testnet USDC Vault on Hoodi, used as collateral by a test restaking vault.",
+  "tags": [
+    "token",
+    "testnet",
+    "vault-shares"
+  ],
+  "links": [
+    {
+      "type": "explorer",
+      "name": "Blockscout",
+      "url": "https://eth-hoodi.blockscout.com/address/0xd5ce93930453362f1979b9eb426d28321e3651ae"
+    }
+  ]
+}

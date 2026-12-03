@@ -1,0 +1,15 @@
+{
+  "name": "Testnet USDC Restaking Vault",
+  "description": "Test vault on Hoodi using Testnet USDC Vault (tUSDC-V) as collateral.",
+  "tags": [
+    "vault",
+    "testnet"
+  ],
+  "links": [
+    {
+      "type": "explorer",
+      "name": "Blockscout",
+      "url": "https://eth-hoodi.blockscout.com/address/0xf6ced75d84f2fb4789c33a2849b720ddd8080f99"
+    }
+  ]
+}

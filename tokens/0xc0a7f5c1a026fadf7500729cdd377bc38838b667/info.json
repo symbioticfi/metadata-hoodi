@@ -1,0 +1,15 @@
+{
+  "name": "Testnet USDC",
+  "description": "Testnet USDC on Hoodi, used for protocol integration testing.",
+  "tags": [
+    "token",
+    "testnet"
+  ],
+  "links": [
+    {
+      "type": "explorer",
+      "name": "Blockscout",
+      "url": "https://eth-hoodi.blockscout.com/address/0xc0a7f5c1a026fadf7500729cdd377bc38838b667"
+    }
+  ]
+}

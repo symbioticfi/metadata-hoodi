@@ -1,0 +1,15 @@
+{
+  "name": "Testnet V1 Chaos Vault 3",
+  "description": "Test vault on Hoodi using Testnet mGLOBAL (mGLOBAL) as collateral.",
+  "tags": [
+    "vault",
+    "testnet"
+  ],
+  "links": [
+    {
+      "type": "explorer",
+      "name": "Blockscout",
+      "url": "https://eth-hoodi.blockscout.com/address/0x845f09fa03fc73e41a2df38f277779e2ee81eb9d"
+    }
+  ]
+}

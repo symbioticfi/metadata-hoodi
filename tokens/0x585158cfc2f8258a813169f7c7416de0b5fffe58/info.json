@@ -1,0 +1,16 @@
+{
+  "name": "Testnet aUSD Vault",
+  "description": "ERC-20 shares of Testnet aUSD Vault on Hoodi, used as collateral by a test restaking vault.",
+  "tags": [
+    "token",
+    "testnet",
+    "vault-shares"
+  ],
+  "links": [
+    {
+      "type": "explorer",
+      "name": "Blockscout",
+      "url": "https://eth-hoodi.blockscout.com/address/0x585158cfc2f8258a813169f7c7416de0b5fffe58"
+    }
+  ]
+}

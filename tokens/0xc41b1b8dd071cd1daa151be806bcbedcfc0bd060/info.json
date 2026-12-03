@@ -1,0 +1,15 @@
+{
+  "name": "Testnet mGLOBAL",
+  "description": "Testnet mGLOBAL on Hoodi, used for protocol integration testing.",
+  "tags": [
+    "token",
+    "testnet"
+  ],
+  "links": [
+    {
+      "type": "explorer",
+      "name": "Blockscout",
+      "url": "https://eth-hoodi.blockscout.com/address/0xc41b1b8dd071cd1daa151be806bcbedcfc0bd060"
+    }
+  ]
+}

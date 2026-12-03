@@ -1,0 +1,15 @@
+{
+  "name": "Testnet mF-ONE",
+  "description": "Testnet mF-ONE on Hoodi, used for protocol integration testing.",
+  "tags": [
+    "token",
+    "testnet"
+  ],
+  "links": [
+    {
+      "type": "explorer",
+      "name": "Blockscout",
+      "url": "https://eth-hoodi.blockscout.com/address/0x0698a96c7095ab43961e410db91b3c12db5462e5"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "aUSD Vault",
+  "description": "Test vault on Hoodi using Testnet aUSD (aUSD) as collateral.",
+  "tags": [
+    "vault",
+    "testnet"
+  ],
+  "links": [
+    {
+      "type": "explorer",
+      "name": "Blockscout",
+      "url": "https://eth-hoodi.blockscout.com/address/0x43c1df8c7a39d561e62bffe624729b0ceec16b7c"
+    }
+  ]
+}
